@@ -11,6 +11,10 @@ A collection of practical SQL problems commonly encountered in analytics and dat
 | Adobe | List borrowers and their books alphabetically | Joins, aggregation, ordered strings | [library-borrowing-habits.sql](library-borrowing-habits.sql) |
 | Infosys | Find students whose Math grade exceeds the Math average | Subqueries, joins, filtering | [math-champions.sql](math-champions.sql) |
 | Walmart | Categorize products by price range | Conditional grouping, counting | [product-category.sql](product-category.sql) |
+| Flipkart | Retrieve weekday sales totals for February 2022 by category | Date filtering, weekday filtering, aggregation | [category-sales-part-1.sql](category-sales-part-1.sql) |
+| Flipkart | Retrieve total sales for every category, including categories with no sales | Outer joins, aggregation, null handling | [category-sales-part-2.sql](category-sales-part-2.sql) |
+| Accenture | Calculate average employee salary for each salary level | Conditional labels, grouping, averages | [employee-salary-levels.sql](employee-salary-levels.sql) |
+| Flipkart | Find positive product reviews containing "excellent" or "amazing" | Pattern matching, case-insensitive filtering | [product-reviews.sql](product-reviews.sql) |
 
 ## Usage
 
