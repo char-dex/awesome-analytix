@@ -15,6 +15,7 @@ A collection of practical SQL problems commonly encountered in analytics and dat
 | Flipkart | Retrieve total sales for every category, including categories with no sales | Outer joins, aggregation, null handling | [category-sales-part-2.sql](category-sales-part-2.sql) |
 | Accenture | Calculate average employee salary for each salary level | Conditional labels, grouping, averages | [employee-salary-levels.sql](employee-salary-levels.sql) |
 | Flipkart | Find positive product reviews containing "excellent" or "amazing" | Pattern matching, case-insensitive filtering | [product-reviews.sql](product-reviews.sql) |
+| Infosys | Find categories with an average price above 500 and at least 20 items, with a 12-month warranty or longer | Conditional filtering, grouping, aggregates, HAVING | [electronics-items-sales.sql](electronics-items-sales.sql) |
 
 ## Usage
 
