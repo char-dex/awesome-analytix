@@ -16,6 +16,13 @@ A collection of practical SQL problems commonly encountered in analytics and dat
 | Accenture | Calculate average employee salary for each salary level | Conditional labels, grouping, averages | [employee-salary-levels.sql](employee-salary-levels.sql) |
 | Flipkart | Find positive product reviews containing "excellent" or "amazing" | Pattern matching, case-insensitive filtering | [product-reviews.sql](product-reviews.sql) |
 | Infosys | Find categories with an average price above 500 and at least 20 items, with a 12-month warranty or longer | Conditional filtering, grouping, aggregates, HAVING | [electronics-items-sales.sql](electronics-items-sales.sql) |
+| Airbnb | Find the top 2 hosts by average listing rating, considering hosts with at least 2 listings | Joins, grouping, HAVING, sorting, limits | [airbin-top-hosts.sql](airbin-top-hosts.sql) |
+| Deloitte | Extract domain names from customer email addresses | String functions, text extraction | [domain-names.sql](domain-names.sql) |
+| Deloitte | Find employees not mentored by employee 3, including employees without a mentor | Filtering, NULL handling | [employee-mentor.sql](employee-mentor.sql) |
+| LinkedIn | Find top-voice creators based on follower count, December post count, and impressions | Date filtering, joins, grouping, HAVING | [linkedin-top-voice.sql](linkedin-top-voice.sql) |
+| Amazon | Find customers whose order count is above the customer average | CTEs, aggregation, subqueries | [premium-customers.sql](premium-customers.sql) |
+| Amazon | Find customers who returned more than 50% of their orders | Joins, conditional aggregation, percentages, HAVING | [return-orders-customer-feedback.sql](return-orders-customer-feedback.sql) |
+| LinkedIn | Find courses with an average score above 70 among students who scored below 70 in at least one course | Subqueries, boolean aggregation, averages | [subject-average-score.sql](subject-average-score.sql) |
 
 ## Usage
 
