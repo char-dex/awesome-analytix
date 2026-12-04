@@ -23,6 +23,10 @@ A collection of practical SQL problems commonly encountered in analytics and dat
 | Amazon | Find customers whose order count is above the customer average | CTEs, aggregation, subqueries | [premium-customers.sql](premium-customers.sql) |
 | Amazon | Find customers who returned more than 50% of their orders | Joins, conditional aggregation, percentages, HAVING | [return-orders-customer-feedback.sql](return-orders-customer-feedback.sql) |
 | LinkedIn | Find courses with an average score above 70 among students who scored below 70 in at least one course | Subqueries, boolean aggregation, averages | [subject-average-score.sql](subject-average-score.sql) |
+| PayPal | Calculate each user's final account balance after all debit and credit transactions | CTEs, joins, conditional sums, sorting | [account-balance.sql](account-balance.sql) |
+| TCS | Find the best employee in each month based on completed projects | CTEs, window functions, ranking, date formatting | [best-employee-award.sql](best-employee-award.sql) |
+| Amazon | Count the number of new cities added to Amazon's operations each year | CTEs, grouping, date extraction | [business-expansion.sql](business-expansion.sql) |
+| Flipkart | Find the top-selling product in each category by quantity, with sales value as a tie-breaker | CTEs, window functions, ranking | [hero-products.sql](hero-products.sql) |
 
 ## Usage
 
