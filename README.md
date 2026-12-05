@@ -27,6 +27,9 @@ A collection of practical SQL problems commonly encountered in analytics and dat
 | TCS | Find the best employee in each month based on completed projects | CTEs, window functions, ranking, date formatting | [best-employee-award.sql](best-employee-award.sql) |
 | Amazon | Count the number of new cities added to Amazon's operations each year | CTEs, grouping, date extraction | [business-expansion.sql](business-expansion.sql) |
 | Flipkart | Find the top-selling product in each category by quantity, with sales value as a tie-breaker | CTEs, window functions, ranking | [hero-products.sql](hero-products.sql) |
+| TCS | Identify users who filed income tax returns late or missed filing in a financial year | Cross joins, left joins, conditional labels | [income-tex-returns.sql](income-tex-returns.sql) |
+| Boat Lifestyle | Find creators with 100k+ followers on at least two platforms and 50k+ views on their latest YouTube video | CTEs, aggregation, window functions, filtering | [boat-lifestyle-marketing.sql](boat-lifestyle-marketing.sql) |
+| Walmart | Calculate total sales using the product price valid on each order date | CTEs, window functions, range joins, aggregation | [dynamic-pricing.sql](dynamic-pricing.sql) |
 
 ## Usage
 
