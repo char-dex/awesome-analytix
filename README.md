@@ -30,6 +30,11 @@ A collection of practical SQL problems commonly encountered in analytics and dat
 | TCS | Identify users who filed income tax returns late or missed filing in a financial year | Cross joins, left joins, conditional labels | [income-tex-returns.sql](income-tex-returns.sql) |
 | Boat Lifestyle | Find creators with 100k+ followers on at least two platforms and 50k+ views on their latest YouTube video | CTEs, aggregation, window functions, filtering | [boat-lifestyle-marketing.sql](boat-lifestyle-marketing.sql) |
 | Walmart | Calculate total sales using the product price valid on each order date | CTEs, window functions, range joins, aggregation | [dynamic-pricing.sql](dynamic-pricing.sql) |
+| Twitter | Group users by the number of tweets they posted in 2022 | Date filtering, aggregation, grouping | [histogram-of-tweets.sql](histogram-of-tweets.sql) |
+| LinkedIn | Find candidates with all the required skills for a Data Science job | Filtering, grouping, HAVING | [data-science-skills.sql](data-science-skills.sql) |
+| Microsoft | Find employees whose salary exceeds the average salary of employees in other departments | Self-joins, grouping, HAVING, sorting | [highly-paid-employees.sql](highly-paid-employees.sql) |
+| Infosys | Count Software Engineers, Data Professionals, and Managers in separate columns | Conditional aggregation, pattern matching | [software-vs-data-analytics-engineer.sql](software-vs-data-analytics-engineer.sql) |
+| Accenture | Find phones each user can afford under the 20-6-20 rule | Cross joins, filtering, aggregation, ordered strings | [warikoo-20-6-20.sql](warikoo-20-6-20.sql) |
 
 ## Usage
 
