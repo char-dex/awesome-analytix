@@ -35,6 +35,16 @@ A collection of practical SQL problems commonly encountered in analytics and dat
 | Microsoft | Find employees whose salary exceeds the average salary of employees in other departments | Self-joins, grouping, HAVING, sorting | [highly-paid-employees.sql](highly-paid-employees.sql) |
 | Infosys | Count Software Engineers, Data Professionals, and Managers in separate columns | Conditional aggregation, pattern matching | [software-vs-data-analytics-engineer.sql](software-vs-data-analytics-engineer.sql) |
 | Accenture | Find phones each user can afford under the 20-6-20 rule | Cross joins, filtering, aggregation, ordered strings | [warikoo-20-6-20.sql](warikoo-20-6-20.sql) |
+| Airbnb | Find the best room type for each location by average occupancy in January 2023 | Joins, date filtering, aggregation, ranking | [airbnb-business.sql](airbnb-business.sql) |
+| Google | Find the date with the lowest average order value and its difference from the highest daily average | CTEs, aggregation, window functions | [average-order-value.sql](average-order-value.sql) |
+| Facebook | Find the number of days between each qualifying user's first and last post in 2021 | Date filtering, aggregation, date arithmetic | [average-post-haitus.sql](average-post-haitus.sql) |
+| Accenture | Find employees who earn more than their manager and joined after them | Self-joins, filtering, sorting | [employee-vs-manager.sql](employee-vs-manager.sql) |
+| NY Times | Count laptop and mobile-device viewership | Conditional aggregation | [laptop-vs-mobile-viewership.sql](laptop-vs-mobile-viewership.sql) |
+| Facebook | Find pages with zero likes | Left joins, NULL handling, sorting | [page-with-no-likes.sql](page-with-no-likes.sql) |
+| Spotify | Find the two most popular tracks among playlists played by at least two users | CTEs, joins, aggregation, HAVING, sorting | [spotify-popular-tracks.sql](spotify-popular-tracks.sql) |
+| Microsoft | Find the two users who sent the most messages in August 2022 | Date filtering, grouping, sorting, limits | [teams-power-users.sql](teams-power-users.sql) |
+| Uber | Divide drivers into top, middle, and bottom rating tiers | Window functions, NTILE | [uber-driver-ratings.sql](uber-driver-ratings.sql) |
+| Tesla | Find parts that have started assembly but are not yet finished | NULL filtering | [unfinished-parts.sql](unfinished-parts.sql) |
 
 ## Usage
 
