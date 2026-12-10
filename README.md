@@ -45,6 +45,8 @@ A collection of practical SQL problems commonly encountered in analytics and dat
 | Microsoft | Find the two users who sent the most messages in August 2022 | Date filtering, grouping, sorting, limits | [teams-power-users.sql](teams-power-users.sql) |
 | Uber | Divide drivers into top, middle, and bottom rating tiers | Window functions, NTILE | [uber-driver-ratings.sql](uber-driver-ratings.sql) |
 | Tesla | Find parts that have started assembly but are not yet finished | NULL filtering | [unfinished-parts.sql](unfinished-parts.sql) |
+| Zomato | Find customers who place multiple orders in a day and calculate their total and qualifying order values | CTEs, date conversion, conditional aggregation, HAVING | [zomato-membership.sql](zomato-membership.sql) |
+| Flipkart | Derive excess or insufficient inventory quantity and value by location and overall | Joins, ROLLUP, subtotal aggregation | [excess-insufficient-inventory.sql](excess-insufficient-inventory.sql) |
 
 ## Usage
 
